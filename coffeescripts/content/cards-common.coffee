@@ -16257,7 +16257,7 @@ exportObj.basicCardData = ->
                 "Stygium Reserve (SL)"
             ]
         }
-                {
+        {
             name: "The Mandalorian (Customized N-1 Starfighter)"
             canonical_name: "The Mandalorian".canonicalize()
             xws: "themandalorian-customizedn1starfighter"
