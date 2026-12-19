@@ -852,3 +852,6 @@ i.xwing-miniatures-ship-st70assaultship:before {
 
 i.xwing-miniatures-ship-rogueclassstarfighter:before {
   content: "|"; }
+
+i.xwing-miniatures-ship-customizedn1starfighter:before {
+  content: "<"; }
