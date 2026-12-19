@@ -12314,6 +12314,64 @@ exportObj.manifestByExpansion =
         }
     ]
 
+    'Customized N-1 Starfighter Expansion Pack': [
+        {
+            name: 'Customized N-1 Starfighter'
+            type: 'ship'
+            count: 1
+        }
+        {
+            name: 'The Mandalorian (Customized N-1 Starfighter)'
+            type: 'pilot'
+            count: 1
+        }
+        {
+            name: 'Leema Kai (Customized N-1 Starfighter)'
+            type: 'pilot'
+            count: 1
+        }
+        {
+            name: 'The Twins'
+            type: 'pilot'
+            count: 2
+        }
+        {
+            name: 'Sector Warlord'
+            type: 'pilot'
+            count: 2
+        }
+        {
+            name: 'R5-D4 (Customized N-1 Starfighter)'
+            type: 'pilot'
+            count: 1
+        }
+        {
+            name: "Peli's Masterpiece"
+            type: 'upgrade'
+            count: 1
+        }
+        {
+            name: 'The Twins'
+            type: 'upgrade'
+            count: 2
+        }
+        {
+            name: 'The Armorer'
+            type: 'upgrade'
+            count: 1
+        }
+        {
+            name: 'R5-D4'
+            type: 'upgrade'
+            count: 1
+        }
+        {
+            name: 'R3 Agromech'
+            type: 'upgrade'
+            count: 2
+        }
+    ]
+
     'Loose Ships': [
         {
             name: 'Auzituck Gunship'
