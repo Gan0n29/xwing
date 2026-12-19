@@ -29,6 +29,7 @@ exportObj.translations.English =
         "HardpointShip": '<i class="xwing-miniatures-font xwing-miniatures-font-hardpoint"></i>'
         "VersatileShip": '<i class="xwing-miniatures-font xwing-miniatures-font-hardpoint"></i>'
         "Tactical Relay": '<i class="xwing-miniatures-font xwing-miniatures-font-tacticalrelay"></i>'
+        "BlackmarketShip": '<i class="xwing-miniatures-font xwing-miniatures-font-hardpoint"></i>'
 
     restrictions:
         "Restrictions": "Restrictions"
@@ -74,6 +75,7 @@ exportObj.translations.English =
         "Hyperdrive": "Hyperdrive"
         "Team": "Team"
         "Cargo": "Cargo"
+        "BlackmarketShip": "Blackmarket Modifications"
 
 
     sources: 
@@ -2353,7 +2355,25 @@ exportObj.cardLoaders.English = () ->
            display_name: """DFS-420"""
            text: """You can perform primary attacks at range 0. %LINEBREAK%After you execute a red maneuver or perform a red action, if there is an enemy ship at range 0-1, you may remove 1 stress token."""
 
+        # Customized N-1 Starfighter
 
+        "The Mandalorian (Customized N-1 Starfighter)":
+            display_name: """The Mandalorian"""
+            text: """While you defend or perform a primary attack, if there are 2 or more enemy ships in your %FRONTARC% at range 0-2, you may add 1 %FOCUS% result."""
+        "Leema Kai (Customized N-1 Starfighter)":
+            display_name: """Leema Kai"""
+            text: """Before you engage, if you are not in any enemy ship's %FRONTARC%, you may acquire a lock on an enemy ship in your %FULLFRONTARC%."""
+        "The Twins":
+            display_name: """The Twins"""
+            text: """After a friendly <strong>The Twins</strong> ship or ship equipped with <strong>The Twins</strong> receives a non-lock red or green token, if you do not have a token of the same type, you <b>must</b> gain a matching token."""
+        "Sector Warlord":
+            display_name: """Sector Warlord"""
+            text: """After you defend, if you modified 1 or more %FOCUS% results, you may perform a %BARRELROLL% or %BOOST% action."""
+        "R5-D4 (Customized N-1 Starfighter)":
+            display_name: """R5-D4"""
+            text: """While you defend, if the attacker is in your %FULLREARARC%, you may spend any number of calculate tokens to change that many blank results to %EVADE% results."""
+
+        
             
         # Epic Ships
         "Republic Judiciary":
@@ -3664,6 +3684,24 @@ exportObj.cardLoaders.English = () ->
            display_name: """Ion Maneuvering Jet"""
            text: """After you fully execute a Koiogran Turn [%KTURN%], you may spend 1 %CHARGE% to perform an action, even while stressed."""
 
+
+        # Customized N-1 Starfighter
+
+        "Pelli's Masterpiece":
+            display_name: """Pelli's Masterpiece"""
+            text: """<strong>Action:</strong> Spend 1 %CHARGE% to perform a %SLAM% action. %LINEBREAK%While you perform a primary attack, if the defender is in your %BULLSEYEARC%, you may roll 1 additional attack die. %LINEBREAK%You can equip <strong>The Child</strong>."""
+        "The Twins":
+            display_name: """The Twins"""
+            text: """After a friendly <strong>The Twins</strong> ship or ship equipped with <strong>The Twins</strong> receives a non-lock red or green token, if you do not have a token of the same type, you <b>must</b> gain a matching token."""
+        "The Armorer":
+            display_name: """The Armorer"""
+            text: """After you perform an attack, if the defender was destroyed, place 1 evade token on this card, then you may repair 1 damage card. %LINEBREAK%At the start of the Engagement Phase, you may remove 1 evade token from this card to gain 1 matching token."""
+        "R5-D4":
+            display_name: """R5-D4"""
+            text: """After you gain a reinforce token, gain 1 deplete token."""
+        "R3 Agromech":
+            display_name: """R3 Agromech"""
+            text: """After you perform an attack that misses, if you are not stressed, you <b>must</b> receive 1 stress token to acquire a lock on the defender."""
             
         # Epic upgrades
         "Admiral Ozzel":
@@ -4144,6 +4182,9 @@ exportObj.cardLoaders.English = () ->
         "Prioritized Weapons Systems":
            display_name: "Prioritized Weapons Systems"
            text: """Before you engage, you may gain a strain token to remove a disarm token."""
+        "Blackmarket Modifications":
+            display_name: "Blackmarket Modifications"
+            text: """You can equip 1 %ILLICIT% or %MODIFICATION% upgrade."""
 
 
             
