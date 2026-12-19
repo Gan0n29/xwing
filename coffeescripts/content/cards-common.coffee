@@ -16273,6 +16273,7 @@ exportObj.basicCardData = ->
                 "Astromech"
                 "Torpedo"
                 "Modification"
+                "Title"
                 "BlackmarketShip"
             ]
         }
@@ -16291,6 +16292,7 @@ exportObj.basicCardData = ->
                 "Astromech"
                 "Torpedo"
                 "Tech"
+                "Title"
                 "BlackmarketShip"
             ]
         }
@@ -16307,6 +16309,7 @@ exportObj.basicCardData = ->
                 "Astromech"
                 "Torpedo"
                 "Modification"
+                "Title"
                 "BlackmarketShip"
             ]
         }
@@ -16323,6 +16326,7 @@ exportObj.basicCardData = ->
                 "Astromech"
                 "Torpedo"
                 "Modification"
+                "Title"
                 "BlackmarketShip"
             ]
         }
@@ -16340,6 +16344,7 @@ exportObj.basicCardData = ->
                 "Crew"
                 "Torpedo"
                 "Modification"
+                "Title"
                 "BlackmarketShip"
             ]
         }
