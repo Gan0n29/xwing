@@ -3698,7 +3698,7 @@ exportObj.cardLoaders.English = () ->
             text: """After you perform an attack, if the defender was destroyed, place 1 evade token on this card, then you may repair 1 damage card. %LINEBREAK%At the start of the Engagement Phase, you may remove 1 evade token from this card to gain 1 matching token."""
         "R5-D4":
             display_name: """R5-D4"""
-            text: """After you gain a reinforce token, gain 1 deplete token."""
+            text: """After you gain a fore reinforce token, gain 1 deplete token."""
         "R3 Agromech":
             display_name: """R3 Agromech"""
             text: """After you perform an attack that misses, if you are not stressed, you <b>must</b> receive 1 stress token to acquire a lock on the defender."""
