@@ -3687,8 +3687,8 @@ exportObj.cardLoaders.English = () ->
 
         # Customized N-1 Starfighter
 
-        "Pelli's Masterpiece":
-            display_name: """Pelli's Masterpiece"""
+        "Peli's Masterpiece":
+            display_name: """Peli's Masterpiece"""
             text: """<strong>Action:</strong> Spend 1 %CHARGE% to perform a %SLAM% action. %LINEBREAK%While you perform a primary attack, if the defender is in your %BULLSEYEARC%, you may roll 1 additional attack die. %LINEBREAK%You can equip <strong>The Child</strong>."""
         "The Twins":
             display_name: """The Twins"""
