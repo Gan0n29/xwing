@@ -1972,6 +1972,31 @@ exportObj.basicCardData = ->
                 [ 2, 2, 2, 2, 2, 0]
                 [ 0, 0, 2, 0, 0, 3]
             ]
+        "Customized N-1 Starfighter":
+            name: "Customized N-1 Starfighter"
+            xws: "customizedn1starfighter"
+            factions: ["Scum and Villainy"]
+            attack: 2
+            agility: 2
+            hull: 3
+            shields: 2
+            chassis: "Blackmarket Modifications"
+            actions: [
+                "Focus"
+                "Lock"
+                "Barrel Roll"
+                "R-> Evade"
+                "Boost"
+                "R-> Evade"
+            ]
+            maneuvers: [
+                [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ]
+                [ 0, 2, 3, 2, 0, 0, 0, 0, 0, 0 ]
+                [ 2, 1, 1, 1, 2, 0, 0, 0, 0, 0 ]
+                [ 2, 1, 1, 1, 2, 0, 3, 3, 0, 0 ]
+                [ 0, 0, 2, 0, 0, 0, 0, 0, 0, 0 ]
+                [ 0, 0, 2, 0, 0, 3, 0, 0, 0, 0 ]
+            ]
 
         # Epic Section
         "CR90 Corellian Corvette":
@@ -16232,6 +16257,92 @@ exportObj.basicCardData = ->
                 "Stygium Reserve (SL)"
             ]
         }
+                {
+            name: "The Mandalorian (Customized N-1 Starfighter)"
+            canonical_name: "The Mandalorian".canonicalize()
+            xws: "themandalorian-customizedn1starfighter"
+            id: 771
+            unique: true
+            faction: "Scum and Villainy"
+            ship: "Customized N-1 Starfighter"
+            skill: 5
+            points: 40
+            keyword: ["Mandalorian"]
+            slots: [
+                "Talent"
+                "Astromech"
+                "Torpedo"
+                "Modification"
+                "BlackmarketShip"
+            ]
+        }
+        {
+            name: "Leema Kai (Customized N-1 Starfighter)"
+            canonical_name: "Leema Kai".canonicalize()
+            xws: "leemakai-customizedn1starfighter"
+            id: 772
+            unique: true
+            faction: "Scum and Villainy"
+            ship: "Customized N-1 Starfighter"
+            skill: 5
+            points: 34
+            slots: [
+                "Talent"
+                "Astromech"
+                "Torpedo"
+                "Tech"
+                "BlackmarketShip"
+            ]
+        }
+        {
+            name: "The Twins"
+            id: 773
+            faction: "Scum and Villainy"
+            ship: "Customized N-1 Starfighter"
+            skill: 3
+            points: 30
+            max_per_squad: 2
+            slots: [
+                "Talent"
+                "Astromech"
+                "Torpedo"
+                "Modification"
+                "BlackmarketShip"
+            ]
+        }
+        {
+            name: "Sector Warlord"
+            id: 774
+            faction: "Scum and Villainy"
+            ship: "Customized N-1 Starfighter"
+            skill: 2
+            points: 30
+            max_per_squad: 2
+            slots: [
+                "Talent"
+                "Astromech"
+                "Torpedo"
+                "Modification"
+                "BlackmarketShip"
+            ]
+        }
+        {
+            name: "R5-D4 (Customized N-1 Starfighter)"
+            canonical_name: "R5-D4".canonicalize()
+            xws: "r5d4-customizedn1starfighter"
+            id: 775
+            unique: true
+            faction: "Scum and Villainy"
+            ship: "Customized N-1 Starfighter"
+            skill: 0
+            points: 28
+            slots: [
+                "Crew"
+                "Torpedo"
+                "Modification"
+                "BlackmarketShip"
+            ]
+        }
     ]
 
     upgradesById: [
@@ -21769,6 +21880,59 @@ exportObj.basicCardData = ->
                 ["Keyword", "Droid"]
             ]
         }
+        {
+            name: "Peli's Masterpiece"
+            id: 536
+            slot: "Title"
+            points: 6
+            unique: true
+            ship: "Customized N-1 Starfighter"
+            confersAddons: [
+                {
+                    type: exportObj.RestrictedUpgrade
+                    slot: "Crew"
+                    filter_func: (upgrade) ->
+                        upgrade.name == "The Child"
+                }
+            ]
+        }
+        {
+            name: "The Twins"
+            id: 537
+            slot: "Crew"
+            points: 6
+            max_per_squad: 2
+            unique: true
+            faction: "Scum and Villainy"
+        }
+        {
+            name: "The Armorer"
+            id: 538
+            slot: "Crew"
+            points: 4
+            unique: true
+            restrictions: [
+                ["Keyword", "Mandalorian"]
+                ["orUnique", "The Mandalorian"]
+            ]
+        }
+        {
+            name: "R5-D4"
+            id: 539
+            slot: "Astromech"
+            points: 4
+            unique: true
+            modifier_func: (stats) ->
+                stats.actions.push 'Reinforce' if 'Reinforce' not in stats.actions
+            faction: ["Rebel Alliance", "Scum and Villainy"]
+        }
+        {
+            name: "R3 Agromech"
+            id: 540
+            slot: "Astromech"
+            points: 2
+            faction: "Scum and Villainy"
+        }
     ]
 
 
@@ -22199,6 +22363,10 @@ exportObj.basicCardData = ->
         {
             name: "Prioritized Weapons Systems"
             id: 55
+        }
+        {
+            name: "Blackmarket Modifications"
+            id: 56
         }
     ]
 
