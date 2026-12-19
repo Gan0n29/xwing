@@ -34,11 +34,15 @@ exportObj.slotsMatching = (slota, slotb) ->
             return true if slotb == 'Torpedo' or slotb == 'Cannon' or slotb == 'Missile'
         when 'VersatileShip'
             return true if slotb == 'Torpedo' or slotb == 'Missile'
+        when 'BlackmarketShip'
+            return true if slotb == 'Illicit' or slotb == 'Modification'
     switch slotb
         when 'HardpointShip'
             return true if slota == 'Torpedo' or slota == 'Cannon' or slota == 'Missile'
         when 'VersatileShip'
             return true if slota == 'Torpedo' or slota == 'Missile'
+        when 'BlackmarketShip'
+            return true if slota == 'Illicit' or slota == 'Modification'
     return false
 
 $.isMobile = ->
@@ -4977,7 +4981,7 @@ class Ship
 
     hasAnotherUnoccupiedSlotLike: (upgrade_obj, upgradeslot) ->
         for upgrade in @upgrades
-            continue if upgrade == upgrade_obj or not exportObj.slotsMatching(upgrade.slot, upgradeslot) or upgrade.slot == "HardpointShip" or upgrade.slot == "VersatileShip"
+            continue if upgrade == upgrade_obj or not exportObj.slotsMatching(upgrade.slot, upgradeslot) or upgrade.slot == "HardpointShip" or upgrade.slot == "VersatileShip" or upgrade.slot == "BlackmarketShip"
             return true unless upgrade.isOccupied()
         false
 
@@ -5037,7 +5041,7 @@ class Ship
                     when "Equipped"
                         if not ((@doesSlotExist(r[1]) and @hasFilledSlotLike(upgrade_obj, r[1]))) then return false
                     when "Slot"
-                        if (not @hasAnotherUnoccupiedSlotLike(upgrade_obj, r[1]) and not upgrade_obj?.occupiesAnUpgradeSlot?(r[1])) or  upgrade_obj.slot == "HardpointShip" or  upgrade_obj.slot == "VersatileShip"  then return false
+                        if (not @hasAnotherUnoccupiedSlotLike(upgrade_obj, r[1]) and not upgrade_obj?.occupiesAnUpgradeSlot?(r[1])) or  upgrade_obj.slot == "HardpointShip" or  upgrade_obj.slot == "VersatileShip" or  upgrade_obj.slot == "BlackmarketShip"  then return false
                     when "AttackArc"
                         if not @data.attackb? then return false
                     when "ShieldsGreaterThan"
