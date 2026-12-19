@@ -31594,6 +31594,16 @@ exportObj.wildSpaceExclusionsList = [
     'Seeker Missiles (Legacy)'
     '"Leebo" (Legacy)'
     'Contingency Protocol (Legacy)'
+    'Customized N-1 Starfighter'
+    'The Mandalorian (Customized N-1 Starfighter)'
+    'Leema Kai (Customized N-1 Starfighter)'
+    'The Twins'
+    'Sector Warlord'
+    'R5-D4 (Customized N-1 Starfighter)'
+    "Pelli's Masterpiece"
+    'The Armorer'
+    'R5-D4'
+    'R3 Agromech'
 ]
 
 exportObj.epicExclusions = (data) ->
